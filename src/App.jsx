@@ -11,20 +11,20 @@ const App = () => {
     <SearchBar></SearchBar>
     <Tabs/>
     <Result></Result>
-     <div className='flex gap-10'>
+     {/* <div className='flex gap-10'>
        <button onClick={async()=>{
      const data = await fetchPhotos("dog")
      console.log(data.results);
      
 
     }} >get photos</button>
-         {/* <button onClick={async()=>{
+         <button onClick={async()=>{
      const data = await fetchvideo("dog")
      console.log(data);
      
 
-    }} >get videos</button> */}
-     </div>
+    }} >get videos</button>
+     </div> */}
     </>
   
     

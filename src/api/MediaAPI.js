@@ -19,5 +19,5 @@ export async function fetchvideo(query, page = 1, per_page = 15) {
     headers: { Authorization: PEXELS_KEY },
   });
 
-  return res.data;
+  return res.data.videos;
 }

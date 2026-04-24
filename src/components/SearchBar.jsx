@@ -10,7 +10,7 @@ const SearchBar = () => {
   const handleSubmit = (e) => {
     e.preventDefault();
     dispatch(setQuery(text));
-    settext("");
+    // settext("");
     // getData(text);
   };
 
